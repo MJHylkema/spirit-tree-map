@@ -2,7 +2,7 @@ package com.mjhylkema.TeleportMaps;
 
 import com.google.gson.Gson;
 import com.google.inject.Provides;
-import com.mjhylkema.TeleportMaps.components.NecklaceOfPassageMap;
+import com.mjhylkema.TeleportMaps.components.chatOptions.NecklaceOfPassageMap;
 import com.mjhylkema.TeleportMaps.components.adventureLog.AdventureLogComposite;
 import com.mjhylkema.TeleportMaps.components.IMap;
 import com.mjhylkema.TeleportMaps.components.MagicCarpetMap;
